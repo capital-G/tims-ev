@@ -21,7 +21,16 @@ default_theme = "light"
 #
 # Sets theme and browser theme color.
 # See https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta/name/theme-color
-accent_color = "#fff"
+accent_color = "#777"
 # Ditto but for the dark theme.
 # If not set regular variant will be used.
 accent_color_dark = "#10486eff"
+
+[extra.nav]
+# Hide the light/dark switcher (site is light-only; the logo is black).
+show_theme_switcher = false
+# The top bar is only rendered when at least one link is defined.
+links = [
+    { name = "Body doubling", url = "@/body-doubling.md" },
+    { name = "Impressum", url = "@/impressum.md" },
+]
